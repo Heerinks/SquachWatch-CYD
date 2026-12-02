@@ -11,11 +11,13 @@ image over USB instead. Source: the `waveshare-s3-touch-lcd-35` branch of this f
 > **Check the back of your board first.** These are for the **ESP32-S3-Touch-LCD-3.5 and 3.5-C**
 > (ST7796 display). They do **not** work on the **3.5B / 3.5B-C** (AXS15231B display): that board
 > shows a screen of random coloured pixels. The silkscreen on the back says which you have.
+> For the 3.5B / 3.5B-C there is an **experimental test image** below.
 
 | File | For |
 |---|---|
 | `squachwatch-waveshare-s3-35-v5-merged.bin` | standard build, screen at 80 MHz |
 | `squachwatch-waveshare-s3-35-40mhz-v5-merged.bin` | same, screen at 40 MHz: use this if you see streaks or torn rows |
+| `squachwatch-waveshare-s3-35b-test1-merged.bin` | **EXPERIMENTAL, for the ESP32-S3-Touch-LCD-3.5B / 3.5B-C only (AXS15231B display).** Built from Waveshare's examples; not yet tested on a real board. Please report what you see: https://github.com/skizzophrenic/SquachWatch-CYD/pull/158 |
 | `squachwatch-waveshare-s3-35-gps-v5-merged.bin` | GPS module on the header (module TX to RXD / GPIO44). Not tested on hardware |
 
 ## Flash (one file, offset 0x0)

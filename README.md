@@ -8,12 +8,15 @@ These are **community builds, not official releases**. The built-in WiFi/Bluetoo
 does not work for them (official updates are signed by the project's key); flash a newer
 image over USB instead. Source: the `waveshare-s3-touch-lcd-35` branch of this fork.
 
+> **Check the back of your board first.** These are for the **ESP32-S3-Touch-LCD-3.5 and 3.5-C**
+> (ST7796 display). They do **not** work on the **3.5B / 3.5B-C** (AXS15231B display): that board
+> shows a screen of random coloured pixels. The silkscreen on the back says which you have.
+
 | File | For |
 |---|---|
-| `squachwatch-waveshare-s3-35-v4-merged.bin` | standard build |
-| `squachwatch-waveshare-s3-35-gps-v4-merged.bin` | GPS module on the header (module TX to RXD / GPIO44). Not tested on hardware |
-
-The screen runs at 80 MHz. Torn rows or speckle? Build `waveshare-s3-35-40mhz` from source.
+| `squachwatch-waveshare-s3-35-v5-merged.bin` | standard build, screen at 80 MHz |
+| `squachwatch-waveshare-s3-35-40mhz-v5-merged.bin` | same, screen at 40 MHz: use this if you see streaks or torn rows |
+| `squachwatch-waveshare-s3-35-gps-v5-merged.bin` | GPS module on the header (module TX to RXD / GPIO44). Not tested on hardware |
 
 ## Flash (one file, offset 0x0)
 1. Plug the board in over USB-C. If no port appears, hold BOOT while plugging in.

@@ -1,4 +1,4 @@
-9e1c6abb4ed897c16160106211d6a62a83016319f78f4bdbebff90dab7a8acb9  squachwatch-waveshare-s3-35-40mhz-v7-merged.bin
-499a26641b3cbe02238092ab2989302bcef3cf8b7bcb1603ac223c095cb6635c  squachwatch-waveshare-s3-35-gps-v7-merged.bin
-02e58881ca8c7989883bbe9f1ab4112c705f7983429b1e31cb83095ed17c501a  squachwatch-waveshare-s3-35-v7-merged.bin
-d135ba328f6947a95f658f0db3a33341231afa43e57b3f287990b8b34db19ffb  squachwatch-waveshare-s3-35b-v7-merged.bin
+b8982545bcc47bb50bf30735ac885a64e72905a6f0a29d0e912e52b8971add14  squachwatch-waveshare-s3-35-40mhz-v8-merged.bin
+97640e9893dc44dfbd7f63aabdf65203ed7d047510dd01a17eb98ec44c0dd3a1  squachwatch-waveshare-s3-35-gps-v8-merged.bin
+8c964d7ddd088c79036da0d8c1cddd01cf5d1b25160244f31a5378232a52ee1f  squachwatch-waveshare-s3-35-v8-merged.bin
+0e9375c027bd4769d3f120c7ba475e9b608c99949defd5bb3ff3d35b764ee3ee  squachwatch-waveshare-s3-35b-v8-merged.bin

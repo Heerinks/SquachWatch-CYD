@@ -22,7 +22,7 @@ this fork.
 
 | File | For | Tested |
 |---|---|---|
-| `squachwatch-waveshare-s3-35-v10-merged.bin` | 3.5 / 3.5-C, screen at 80 MHz | Not run yet. The same code on the previous upstream base ran on a real 3.5-C: screen, touch, SD card, speaker and the HD pack all worked |
+| `squachwatch-waveshare-s3-35-v10-merged.bin` | 3.5 / 3.5-C, screen at 80 MHz | Run on a real 3.5-C and works: screen, touch, SD card with the HD pack, speaker and battery |
 | `squachwatch-waveshare-s3-35-40mhz-v10-merged.bin` | same, screen at 40 MHz: use it if you see streaks or torn rows | Not run on v10 (an earlier build of this variant was reported working on a 3.5) |
 | `squachwatch-waveshare-s3-35b-v10-merged.bin` | 3.5B / 3.5B-C (AXS15231B, QSPI) | Not run on v10; HD playback not run on a 3.5B. The earlier whole-frame build (test3) was reported working on a 3.5B; the 3.5B-C is untried |
 | `squachwatch-waveshare-s3-35-gps-v10-merged.bin` | 3.5 / 3.5-C with a GPS module on the header (module TX to RXD / GPIO44) | Not tested on hardware |
